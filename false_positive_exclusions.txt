@@ -1,4 +1,3 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
@@ -15,6 +14,8 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Minecraft
+NICommunityForum
 ObservableHQ
 Odysee
 PCGamer
@@ -28,6 +29,8 @@ Shelf
 SlideShare
 Splice
 Spotify
+Strava
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -36,10 +39,10 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
