@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Chatujme.cz
 Codolio
 DeviantArt
@@ -26,6 +27,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -38,6 +40,6 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+threads
 xHamster
