@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -16,6 +17,7 @@ Hubski
 Instapaper
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -28,7 +30,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
+Tenor
 TryHackMe
 Velomania
 Vero
@@ -41,6 +43,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
