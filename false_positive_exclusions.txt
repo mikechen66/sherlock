@@ -1,25 +1,27 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
+F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -30,11 +32,12 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
 Trakt
 TryHackMe
 Velomania
 Vero
-WordPress
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
