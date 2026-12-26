@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -17,6 +18,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -43,4 +45,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
